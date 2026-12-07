@@ -1,0 +1,228 @@
+{
+  "format": "leica-quf-xor-ff",
+  "modelId": "CAYMN",
+  "vendor": "leica",
+  "crcMatch": true,
+  "partitions": [
+    {
+      "index": 0,
+      "name": "loader1",
+      "offset": 2560,
+      "size": 4096,
+      "flashAddr": 0,
+      "flags": 3,
+      "expectedSha256": "45ee46bf11aa8abb015522676f6173fc50494fcb72957df716b8cc7c6db6696a",
+      "sha256Match": false
+    },
+    {
+      "index": 1,
+      "name": "loader2",
+      "offset": 6656,
+      "size": 32768,
+      "flashAddr": 4096,
+      "flags": 3,
+      "expectedSha256": "2ba8f8c29cd7b9a3fa2532b1c52365e41167384791180eb17a779a2aac98cede",
+      "sha256Match": false
+    },
+    {
+      "index": 2,
+      "name": "loader3",
+      "offset": 39424,
+      "size": 40960,
+      "flashAddr": 36864,
+      "flags": 3,
+      "expectedSha256": "6e78d7360d542786938700f9c68a556f278abbf4111e7b83c909939b246e95a3",
+      "sha256Match": false
+    },
+    {
+      "index": 3,
+      "name": "program",
+      "offset": 80384,
+      "size": 8388608,
+      "flashAddr": 524288,
+      "flags": 3,
+      "expectedSha256": "6d27fe868d77085de173f8beda2fd09e7aece19496113ed5611f038434697185",
+      "sha256Match": false
+    },
+    {
+      "index": 4,
+      "name": "storage",
+      "offset": 8468992,
+      "size": 0,
+      "flashAddr": 9830400,
+      "flags": 2,
+      "expectedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256Match": true
+    },
+    {
+      "index": 5,
+      "name": "postboot1",
+      "offset": 8468992,
+      "size": 7602176,
+      "flashAddr": 9830400,
+      "flags": 3,
+      "expectedSha256": "93b79a43b7cc80bd78789870937b2064efa2cdf490d1c55e5cfdb610f1e818fd",
+      "sha256Match": false
+    },
+    {
+      "index": 6,
+      "name": "postboot2",
+      "offset": 16071168,
+      "size": 6422528,
+      "flashAddr": 17432576,
+      "flags": 3,
+      "expectedSha256": "39ee96e9ff968283108d9393d87eee0a2d68632759e3db7528601b58169fd312",
+      "sha256Match": false
+    },
+    {
+      "index": 7,
+      "name": "postboot3",
+      "offset": 22493696,
+      "size": 131072,
+      "flashAddr": 23855104,
+      "flags": 3,
+      "expectedSha256": "22b689e62937d3cf0e9c054414f1dda19dd85ba52b41ccbb8f75bb5173f7a2e1",
+      "sha256Match": false
+    },
+    {
+      "index": 8,
+      "name": "postboot4",
+      "offset": 22624768,
+      "size": 131072,
+      "flashAddr": 23986176,
+      "flags": 3,
+      "expectedSha256": "c83bad67428c5c19958740d689e4d2718dd6d85a4d22c0f1f6ac0c286d3de3a4",
+      "sha256Match": false
+    },
+    {
+      "index": 9,
+      "name": "postboot5",
+      "offset": 22755840,
+      "size": 1703936,
+      "flashAddr": 24117248,
+      "flags": 3,
+      "expectedSha256": "9f21609aa320097aa0b7d6ede0e4d75fd189c94cdc599d55a517062d5bd45f2d",
+      "sha256Match": false
+    },
+    {
+      "index": 10,
+      "name": "dram_sleep",
+      "offset": 24459776,
+      "size": 6144,
+      "flashAddr": 25821184,
+      "flags": 3,
+      "expectedSha256": "6de82719774d9da009cc28e9d33cc4a2fe14cd66d16649b0af335285215d3db8",
+      "sha256Match": false
+    },
+    {
+      "index": 11,
+      "name": "eep_ow_a",
+      "offset": 24465920,
+      "size": 18432,
+      "flashAddr": 25952256,
+      "flags": 3,
+      "expectedSha256": "c698250e5dffa641fc9a9f0b8cf1a9bc1dd421d1346e74b524567fc79e5e7ab0",
+      "sha256Match": false
+    },
+    {
+      "index": 12,
+      "name": "eep_ow_b",
+      "offset": 24484352,
+      "size": 18432,
+      "flashAddr": 26083328,
+      "flags": 3,
+      "expectedSha256": "c698250e5dffa641fc9a9f0b8cf1a9bc1dd421d1346e74b524567fc79e5e7ab0",
+      "sha256Match": false
+    },
+    {
+      "index": 13,
+      "name": "eep_adjfix",
+      "offset": 24502784,
+      "size": 49152,
+      "flashAddr": 26214400,
+      "flags": 3,
+      "expectedSha256": "6e772b321141eff67d1070f0a8ea290f88991518e93cd7604ccecd32326be26c",
+      "sha256Match": false
+    },
+    {
+      "index": 14,
+      "name": "history",
+      "offset": 24551936,
+      "size": 262144,
+      "flashAddr": 26345472,
+      "flags": 2,
+      "expectedSha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "sha256Match": false
+    },
+    {
+      "index": 15,
+      "name": "music",
+      "offset": 24814080,
+      "size": 3538944,
+      "flashAddr": 26607616,
+      "flags": 3,
+      "expectedSha256": "5dcc34ae10f9d7be2150752d7fbf4e7bae58d585ea3b3eeff93e985cf557c723",
+      "sha256Match": false
+    },
+    {
+      "index": 16,
+      "name": "osdover",
+      "offset": 28353024,
+      "size": 7340032,
+      "flashAddr": 30146560,
+      "flags": 3,
+      "expectedSha256": "177dd7e37f41a423a2bb2b36912439e9e14e9fcaf4d92cfc5a40a9dc07e2eeb8",
+      "sha256Match": false
+    },
+    {
+      "index": 17,
+      "name": "osddata",
+      "offset": 35693056,
+      "size": 7340032,
+      "flashAddr": 37486592,
+      "flags": 3,
+      "expectedSha256": "424cc94ec21ef2d6cc7875bba1f4ca2a6a424a84537865db126de8638fb0d7c3",
+      "sha256Match": false
+    },
+    {
+      "index": 18,
+      "name": "koutei_kao",
+      "offset": 43033088,
+      "size": 114688,
+      "flashAddr": 46399488,
+      "flags": 3,
+      "expectedSha256": "0fb19aef2e26fbb568abce93c300cb41b2754c6e309726c880fd11c2a1f7776d",
+      "sha256Match": false
+    },
+    {
+      "index": 19,
+      "name": "eep_net_a",
+      "offset": 43147776,
+      "size": 16384,
+      "flashAddr": 46530560,
+      "flags": 2,
+      "expectedSha256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee",
+      "sha256Match": false
+    },
+    {
+      "index": 20,
+      "name": "eep_net_b",
+      "offset": 43164160,
+      "size": 16384,
+      "flashAddr": 46661632,
+      "flags": 2,
+      "expectedSha256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee",
+      "sha256Match": true
+    },
+    {
+      "index": 21,
+      "name": "welcom_fs",
+      "offset": 43180544,
+      "size": 8388608,
+      "flashAddr": 47054848,
+      "flags": 3,
+      "expectedSha256": "c140e1f3dd510b6486c863a15125745c22838f23e6496c2c878c788699cef172",
+      "sha256Match": false
+    }
+  ]
+}

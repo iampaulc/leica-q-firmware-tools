@@ -1,0 +1,4 @@
+*.bin
+*.zip
+*.quf
+!decrypted_partitions/*.bin
